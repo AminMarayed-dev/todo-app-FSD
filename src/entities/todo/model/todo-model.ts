@@ -1,8 +1,8 @@
 export type TodoItem = {
   id: string;
   title: string;
-  status: "completed" | "uncompleted";
-  dueDate: string;
+  completed: boolean;
+  due_date: string;
 };
 
-export type Todo = TodoItem[];
+export type Todos = TodoItem[];

@@ -1,10 +1,11 @@
+import TodoList from "../../widgets/todo-list/todo-list";
 
 function HomePage() {
   return (
     <div>
-      home-page
+      <TodoList />
     </div>
-  )
+  );
 }
 
-export default HomePage
+export default HomePage;

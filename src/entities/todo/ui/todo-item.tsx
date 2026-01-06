@@ -5,8 +5,8 @@ function TodoItem({ todo }: { todo: TodoItem }) {
     <section>
       <div className="flex items-center justify-between">
         <h3>{todo.title}</h3>
-        <p>{todo.dueDate}</p>
-        <p>{todo.status}</p>
+        <p>{todo.due_date}</p>
+        <p>{todo.completed}</p>
       </div>
     </section>
   );
